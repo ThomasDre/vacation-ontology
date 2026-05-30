@@ -1,0 +1,1407 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2/"
+     xml:base="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:vacation="http://www.semanticweb.org/dresc/ontologies/2026/4/vacation#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#bestSeason -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#bestSeason">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Season"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasActivity -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasActivity">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasClimate -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasClimate">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ClimateType"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasCostLevel -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasCostLevel">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CostLevel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasLocation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasLocation">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#suitableFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#suitableFor">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#TravelerType"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#AdventureActivity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#AdventureActivity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#AdventureDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#AdventureDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasActivity"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#AdventureActivity"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Apartment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Apartment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ApartmentDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ApartmentDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Apartment"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#AutumnDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#AutumnDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#bestSeason"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Autumn"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BackpackerDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BackpackerDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasActivity"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#suitableFor"/>
+                                        <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BackpackerTraveler"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Beach -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Beach">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BeachDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BeachDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasLocation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Beach"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BudgetAccomodation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BudgetAccomodation">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasCostLevel"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#LowCost"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BudgetDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BudgetDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BudgetAccomodation"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CampingDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CampingDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CampingSite"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CampingSite -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CampingSite">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#City -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#City">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CityDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CityDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasLocation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#City"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ClimateType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ClimateType"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ColdDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ColdDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasClimate"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ColdClimate"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CostLevel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CostLevel"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Countryside -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Countryside">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CountrysideDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CountrysideDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasLocation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Countryside"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CulturalActivity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CulturalActivity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CulturalDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CulturalDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasActivity"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CulturalActivity"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasActivity"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasLocation"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Location"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ExclusiveDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ExclusiveDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation"/>
+                                <owl:someValuesFrom>
+                                    <owl:Class>
+                                        <owl:intersectionOf rdf:parseType="Collection">
+                                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+                                            <owl:Restriction>
+                                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasCostLevel"/>
+                                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HighCost"/>
+                                            </owl:Restriction>
+                                        </owl:intersectionOf>
+                                    </owl:Class>
+                                </owl:someValuesFrom>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation"/>
+                                <owl:allValuesFrom>
+                                    <owl:Class>
+                                        <owl:intersectionOf rdf:parseType="Collection">
+                                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+                                            <owl:Restriction>
+                                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasCostLevel"/>
+                                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HighCost"/>
+                                            </owl:Restriction>
+                                        </owl:intersectionOf>
+                                    </owl:Class>
+                                </owl:allValuesFrom>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ExpensiveAccomodation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ExpensiveAccomodation">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasCostLevel"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HighCost"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamiliyBeachHolidayDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamiliyBeachHolidayDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BeachDestination"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamilyDestination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasActivity"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Swimming"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamilyDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamilyDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasActivity"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#suitableFor"/>
+                                        <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamilyTraveler"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HoneymoonDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HoneymoonDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#LuxuryDestination"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#RomanticalDestination"/>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hostel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hostel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BudgetAccomodation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HostelDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HostelDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hostel"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hotel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hotel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HotelDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HotelDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hotel"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Island -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Island">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#IslandDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#IslandDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasLocation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Island"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Location -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Location"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#LuxuryBeachResortDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#LuxuryBeachResortDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BeachDestination"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#LuxuryDestination"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ResortDestination"/>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#LuxuryDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#LuxuryDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ExpensiveAccomodation"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MediumCostDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MediumCostDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MidRangeAccomodation"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MidRangeAccomodation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MidRangeAccomodation">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasCostLevel"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MediumCost"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MildDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MildDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasClimate"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MildClimate"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Mountain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Mountain">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MountainDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MountainDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasLocation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Mountain"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#RelaxationActivity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#RelaxationActivity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#RelaxingDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#RelaxingDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasActivity"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#RelaxationActivity"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Resort -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Resort">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ResortDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ResortDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Resort"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#RomanticCityTripLocation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#RomanticCityTripLocation">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CityDestination"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasActivity"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#suitableFor"/>
+                                        <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CoupleTraveler"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#RomanticalDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#RomanticalDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasActivity"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#suitableFor"/>
+                                        <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CoupleTraveler"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Season -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Season"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SportActivity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SportActivity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SpringDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SpringDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#bestSeason"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Spring"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SummerDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SummerDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#bestSeason"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Summer"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#TravelerType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#TravelerType"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WarmDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WarmDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasClimate"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WarmClimate"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WinterDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WinterDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#bestSeason"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Winter"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WinterSportActivity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WinterSportActivity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SportActivity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WinterSportDestination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WinterSportDestination">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasActivity"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WinterSportActivity"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Adventurous -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Adventurous"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Autumn -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Autumn">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Season"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BackpackerTraveler -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BackpackerTraveler">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#TravelerType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ColdClimate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ColdClimate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ClimateType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Concert -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Concert">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CulturalActivity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CoupleTraveler -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CoupleTraveler">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#TravelerType"/>
+        <owl:differentFrom rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SoloTraveler"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Cultural -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Cultural"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamilyOriented -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamilyOriented"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamilyTraveler -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamilyTraveler">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#TravelerType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HighCost -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HighCost">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CostLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hiking -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hiking">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#AdventureActivity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#LowCost -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#LowCost">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CostLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MediumCost -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MediumCost">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CostLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MildClimate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MildClimate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ClimateType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Museum -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Museum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CulturalActivity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Relaxed -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Relaxed"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Romantic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Romantic"/>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Skiing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Skiing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WinterSportActivity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SoloTraveler -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SoloTraveler">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#TravelerType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Spa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Spa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#RelaxationActivity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Spring -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Spring">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Season"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Summer -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Summer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Season"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Swimming -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Swimming">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SportActivity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WarmClimate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WarmClimate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ClimateType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Winter -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Winter">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Season"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Accomodation"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Activity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Location"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#AdventureActivity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CulturalActivity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#RelaxationActivity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SportActivity"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Apartment"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CampingSite"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hostel"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hotel"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Resort"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Beach"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#City"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Countryside"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Island"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Mountain"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Adventurous"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Cultural"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamilyOriented"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Relaxed"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Romantic"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Autumn"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Spring"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Summer"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Winter"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ColdClimate"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MildClimate"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WarmClimate"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HighCost"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#LowCost"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MediumCost"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

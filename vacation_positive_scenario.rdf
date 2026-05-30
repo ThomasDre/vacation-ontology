@@ -1,0 +1,275 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario/"
+     xml:base="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:vacation="http://www.semanticweb.org/dresc/ontologies/2026/4/vacation#"
+     xmlns:vacationV2="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario">
+        <owl:imports rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#AirBnB_Paris -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#AirBnB_Paris">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Apartment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Aurea_Borealis -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Aurea_Borealis">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#AdventureActivity"/>
+        <vacationV2:suitableFor rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CoupleTraveler"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Camino_del_Norte -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Camino_del_Norte">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#AdventureActivity"/>
+        <vacationV2:suitableFor rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#BackpackerTraveler"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Crete -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Crete">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+        <vacationV2:bestSeason rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Summer"/>
+        <vacationV2:hasAccomodation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#White_Palace_Crete"/>
+        <vacationV2:hasActivity rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Swimming"/>
+        <vacationV2:hasClimate rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#WarmClimate"/>
+        <vacationV2:hasLocation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Crete_Island"/>
+        <vacationV2:hasLocation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Seitan_Limani"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Crete_Island -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Crete_Island">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Island"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Eifeltower -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Eifeltower">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CulturalActivity"/>
+        <vacationV2:suitableFor rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CoupleTraveler"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Gili_Lankanfushi_Resort -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Gili_Lankanfushi_Resort">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Resort"/>
+        <vacationV2:hasCostLevel rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HighCost"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Hochkönig -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Hochkönig">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Mountain"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#La_Reserve -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#La_Reserve">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hotel"/>
+        <vacationV2:hasCostLevel rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#HighCost"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Lakanfushi_Beach -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Lakanfushi_Beach">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Beach"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Lluarca -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Lluarca">
+        <vacationV2:bestSeason rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Spring"/>
+        <vacationV2:hasAccomodation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Villa_de_Luarca_Hostel"/>
+        <vacationV2:hasActivity rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Camino_del_Norte"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Louvre -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Louvre">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CulturalActivity"/>
+        <vacationV2:suitableFor rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CoupleTraveler"/>
+        <vacationV2:suitableFor rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamilyTraveler"/>
+        <vacationV2:suitableFor rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#SoloTraveler"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Male -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Male">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Island"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Male_City -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Male_City">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#City"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Maledives -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Maledives">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#hasAccomodation"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:oneOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Gili_Lankanfushi_Resort"/>
+                        </owl:oneOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdf:type>
+        <vacationV2:hasAccomodation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Gili_Lankanfushi_Resort"/>
+        <vacationV2:hasActivity rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Spa"/>
+        <vacationV2:hasActivity rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Swimming"/>
+        <vacationV2:hasLocation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Lakanfushi_Beach"/>
+        <vacationV2:hasLocation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Male"/>
+        <vacationV2:hasLocation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Male_City"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Paris -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Paris">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+        <vacationV2:hasAccomodation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#AirBnB_Paris"/>
+        <vacationV2:hasAccomodation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#La_Reserve"/>
+        <vacationV2:hasActivity rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Eifeltower"/>
+        <vacationV2:hasClimate rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MildClimate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Seecamp_Zell_am_See -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Seecamp_Zell_am_See">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CampingSite"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Seitan_Limani -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Seitan_Limani">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Beach"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#SmartHotel_Tromsoe -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#SmartHotel_Tromsoe">
+        <vacationV2:hasCostLevel rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MediumCost"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Tromsoe -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Tromsoe">
+        <vacationV2:hasAccomodation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#SmartHotel_Tromsoe"/>
+        <vacationV2:hasActivity rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Aurea_Borealis"/>
+        <vacationV2:hasClimate rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#ColdClimate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Villa_de_Luarca_Hostel -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Villa_de_Luarca_Hostel">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hostel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#White_Palace_Crete -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#White_Palace_Crete">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Resort"/>
+        <vacationV2:hasCostLevel rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#MediumCost"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Zell_am_See -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Zell_am_See">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Destination"/>
+        <vacationV2:hasAccomodation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Seecamp_Zell_am_See"/>
+        <vacationV2:hasActivity rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Hiking"/>
+        <vacationV2:hasActivity rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Skiing"/>
+        <vacationV2:hasLocation rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/positive_scenario#Hochkönig"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Spa -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Spa">
+        <vacationV2:suitableFor rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#CoupleTraveler"/>
+    </rdf:Description>
+    
+
+
+    <!-- http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Swimming -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#Swimming">
+        <vacationV2:suitableFor rdf:resource="http://www.semanticweb.org/dresc/ontologies/2026/4/vacationV2#FamilyTraveler"/>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
